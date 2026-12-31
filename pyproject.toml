@@ -18,7 +18,7 @@ price-passport-score = "price_passport.scoring:main"
 
 [dependency-groups]
 dev = [
-    "mlflow-skinny==2.22.0",
+    "mlflow-skinny==3.19.0",
     "mypy>=2.4",
     "numpy==2.1.3",
     "pandas==2.2.3",
